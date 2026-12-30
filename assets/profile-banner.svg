@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" role="img" aria-labelledby="title">
+<title id="title">Ishani Jagadisha — a little corner of the internet, Curious by nature.</title>
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#221439"/><stop offset="1" stop-color="#302041"/></linearGradient><pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="0.8" fill="#ad94d6" opacity=".18"/></pattern></defs>
+<rect width="1000" height="300" rx="14" fill="#1a1328"/>
+<rect x="9" y="9" width="982" height="282" rx="10" fill="url(#dots)" stroke="#5e407d" stroke-width="2"/>
+<path d="M32 48H532" stroke="#6a4f80" stroke-dasharray="2 7"/>
+<text x="34" y="37" fill="#b59cd0" font-family="monospace" font-size="13" letter-spacing="2">A LITTLE CORNER OF THE INTERNET</text>
+<text x="32" y="122" fill="#f2e9ff" font-family="Georgia,serif" font-weight="700" font-style="italic" font-size="54">Ishani Jagadisha</text>
+<path d="M35 140q200 13 439 -2" stroke="#aa83dd" stroke-width="3" stroke-linecap="round" fill="none"/>
+<text x="36" y="177" fill="#d8baf7" font-family="monospace" font-size="23">Curious by nature.</text>
+<text x="36" y="210" fill="#b7a6c9" font-family="sans-serif" font-size="16">learning code, security &amp; a little bit of everything.</text>
+<rect x="35" y="237" width="298" height="29" rx="4" fill="#302344" stroke="#694989"/>
+<text x="46" y="256" fill="#e5cffb" font-family="monospace" font-size="13">● currently: figuring things out</text>
+<path d="M559 20V280" stroke="#513b68" stroke-dasharray="4 7"/>
+<g shape-rendering="crispEdges">
+<!-- Window -->
+<rect x="590" y="22" width="366" height="204" fill="#3d2a51"/>
+<rect x="598" y="30" width="350" height="188" fill="url(#sky)"/>
+<rect x="615" y="46" width="318" height="162" fill="#312043"/>
+<rect x="621" y="52" width="306" height="150" fill="#261838"/>
+<rect x="624" y="163" width="300" height="39" fill="#39264e"/>
+<path d="M625 153H660V136H684V172H713V143H730V123H761V161H796V129H824V149H855V132H886V162H924V202H625Z" fill="#432c57"/>
+<path d="M625 183H651V163H682V186H713V166H748V176H777V155H810V183H849V169H874V181H924V202H625Z" fill="#5d3a73"/>
+<!-- Moon, crescent using pixel blocks -->
+<path d="M849 65H879V71H873V77H867V95H873V101H879V107H849V101H837V95H831V77H837V71H849Z" fill="#e4c9fa"/>
+<!-- Window crossbars -->
+<rect x="768" y="52" width="9" height="150" fill="#674880"/><rect x="621" y="130" width="306" height="8" fill="#674880"/>
+<!-- Desk, chair, books -->
+<rect x="580" y="231" width="390" height="10" fill="#aa79c8"/>
+<rect x="580" y="241" width="390" height="13" fill="#5e3d75"/>
+<rect x="602" y="254" width="9" height="28" fill="#4d3264"/><rect x="937" y="254" width="9" height="28" fill="#4d3264"/>
+<rect x="594" y="215" width="90" height="16" fill="#77508f"/><rect x="601" y="218" width="73" height="10" fill="#cdb6d8"/>
+<rect x="603" y="203" width="77" height="12" fill="#9377b1"/><rect x="611" y="205" width="62" height="7" fill="#e1c7e9"/>
+<!-- Laptop -->
+<rect x="700" y="164" width="120" height="61" fill="#76519b"/>
+<rect x="705" y="169" width="110" height="51" fill="#181126"/>
+<path d="M772 182h29v5h-29zm-42 11h46v4h-46zm5 11h34v4h-34z" fill="#ad89d4"/>
+<path d="M716 185l7 6-7 6 4 4 11-10-11-10z" fill="#e7b6f5"/>
+<rect x="694" y="225" width="132" height="6" fill="#af87d5"/>
+<!-- open book -->
+<path d="M830 219H866L882 226V230H829Z" fill="#eedcf9"/><path d="M882 226L900 218H921V230H882Z" fill="#c7a5e0"/><path d="M842 223h21m30 0h18" stroke="#9175ae" stroke-width="2"/>
+<rect x="922" y="205" width="17" height="25" fill="#ac72bb"/><rect x="939" y="210" width="7" height="14" fill="#ac72bb"/><rect x="941" y="213" width="3" height="8" fill="#1a1328"/>
+<!-- tiny raven silhouette -->
+<g id="raven" transform="translate(0,0)">
+<path d="M635 167h22v6h10v12h11v7h-15v12h-17l-4 8h-9l5-12h-12v-19h4v-10h5Z" fill="#180f23"/>
+<path d="M635 183h12v5h9v14h-18l-1-7h-6v-8h4Z" fill="#514065"/>
+<rect x="638" y="204" width="3" height="7" fill="#b59ac3"/><rect x="649" y="204" width="3" height="7" fill="#b59ac3"/>
+<rect x="655" y="177" width="4" height="4" fill="#dfbcff" id="eye"><animate attributeName="opacity" values="1;1;0;1;1" keyTimes="0;.75;.78;.82;1" dur="4.8s" repeatCount="indefinite"/></rect>
+</g>
+<!-- sparkles -->
+<g id="animated-stars"><path d="M636 68h5v-5h3v5h5v3h-5v5h-3v-5h-5Z" fill="#d6b0f3" opacity="1.00"><animate attributeName="opacity" values=".3;1;.3" dur="2.8s" repeatCount="indefinite" begin="-0.0s"/></path><path d="M690 96h6v-6h4v6h6v4h-6v6h-4v-6h-6Z" fill="#d6b0f3" opacity="1.00"><animate attributeName="opacity" values=".3;1;.3" dur="3.25s" repeatCount="indefinite" begin="-0.33s"/></path><path d="M748 74h5v-5h3v5h5v3h-5v5h-3v-5h-5Z" fill="#d6b0f3" opacity="1.00"><animate attributeName="opacity" values=".3;1;.3" dur="3.6999999999999997s" repeatCount="indefinite" begin="-0.66s"/></path><path d="M803 81h5v-5h3v5h5v3h-5v5h-3v-5h-5Z" fill="#d6b0f3" opacity="1.00"><animate attributeName="opacity" values=".3;1;.3" dur="2.8s" repeatCount="indefinite" begin="-0.99s"/></path><path d="M895 78h5v-5h3v5h5v3h-5v5h-3v-5h-5Z" fill="#d6b0f3" opacity="1.00"><animate attributeName="opacity" values=".3;1;.3" dur="3.25s" repeatCount="indefinite" begin="-1.32s"/></path><path d="M880 118h3v-3h2v3h3v2h-3v3h-2v-3h-3Z" fill="#d6b0f3" opacity="1.00"><animate attributeName="opacity" values=".3;1;.3" dur="3.6999999999999997s" repeatCount="indefinite" begin="-1.6500000000000001s"/></path><path d="M660 119h3v-3h2v3h3v2h-3v3h-2v-3h-3Z" fill="#d6b0f3" opacity="1.00"><animate attributeName="opacity" values=".3;1;.3" dur="2.8s" repeatCount="indefinite" begin="-1.98s"/></path><path d="M725 110h3v-3h2v3h3v2h-3v3h-2v-3h-3Z" fill="#d6b0f3" opacity="1.00"><animate attributeName="opacity" values=".3;1;.3" dur="3.25s" repeatCount="indefinite" begin="-2.31s"/></path><path d="M811 114h3v-3h2v3h3v2h-3v3h-2v-3h-3Z" fill="#d6b0f3" opacity="1.00"><animate attributeName="opacity" values=".3;1;.3" dur="3.6999999999999997s" repeatCount="indefinite" begin="-2.64s"/></path><path d="M900 110h5v-5h3v5h5v3h-5v5h-3v-5h-5Z" fill="#d6b0f3" opacity="1.00"><animate attributeName="opacity" values=".3;1;.3" dur="2.8s" repeatCount="indefinite" begin="-2.97s"/></path><path d="M858 55h3v-3h2v3h3v2h-3v3h-2v-3h-3Z" fill="#d6b0f3" opacity="1.00"><animate attributeName="opacity" values=".3;1;.3" dur="3.25s" repeatCount="indefinite" begin="-3.3000000000000003s"/></path></g>
+<rect id="cursor" x="778" y="204" width="8" height="4" fill="#dfa9f7"><animate attributeName="opacity" values="1;1;.1;.1;1" dur="1.6s" repeatCount="indefinite"/></rect>
+<g id="steam" stroke="#cda9e6" stroke-width="2" fill="none" opacity=".6"><animateTransform attributeName="transform" type="translate" values="0 1;0 -5;0 1" dur="2s" repeatCount="indefinite"/><path d="M930 199v-4l-4-5v-6M937 197v-3l4-5v-6"/></g>
+</g>
+<text x="968" y="279" font-family="monospace" font-size="10" text-anchor="end" fill="#a28ab5">late-night workbench / 01</text>
+</svg>
